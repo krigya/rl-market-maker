@@ -67,3 +67,5 @@ hold their performance on a real (fat-tailed) AAPL price path (Phase 5).
 
 All phases complete. Full write-up in [`report/report.md`](report/report.md);
 phase-by-phase notebooks in [`notebooks/`](notebooks/).
+
+
